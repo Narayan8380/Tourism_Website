@@ -1,0 +1,175 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Dwarkadhish Temple</title>
+    <style>
+        
+    /* Reset & Fonts */
+    * { margin: 0; padding: 0; box-sizing: border-box; }
+    body {
+      font-family: Arial, sans-serif;
+      color: #fff;
+      background: #000;
+      overflow-x: hidden;
+    }
+
+    /* Background Video */
+    .video-background {
+      position: fixed;
+      top: 0; left: 0;
+      width: 100%; height: 100%;
+      object-fit: cover;
+      z-index: -2;
+    }
+
+    /* Dark Overlay */
+    .video-overlay {
+      position: fixed;
+      top: 0; left: 0;
+      width: 100%; height: 100%;
+      background: rgba(0, 0, 0, 0.55);
+      z-index: -1;
+    }
+
+    /* Content */
+    .content {
+      position: relative;
+      z-index: 1;
+      padding: 40px;
+      text-align: center;
+    }
+
+    h1 {
+      font-size: 2.5rem;
+      margin-bottom: 20px;
+      text-shadow: 0 0 15px rgba(0,0,0,0.9);
+    }
+
+    p {
+      max-width: 800px;
+      margin: 0 auto 40px auto;
+      line-height: 1.6;
+      font-size: 1.1rem;
+      background: rgba(0, 0, 0, 0.6);
+      padding: 20px;
+      border-radius: 10px;
+    }
+
+    /* Media Slider */
+    .media-slider {
+      display: flex;
+      gap: 20px;
+      overflow-x: auto;
+      scroll-behavior: smooth;
+      padding: 20px;
+      margin-bottom: 30px;
+    }
+
+    .media-slider::-webkit-scrollbar {
+      height: 10px;
+    }
+    .media-slider::-webkit-scrollbar-thumb {
+      background: #888;
+      border-radius: 10px;
+    }
+
+    .media-slider img,
+    .media-slider video {
+      height: 300px;
+      flex-shrink: 0;
+      border-radius: 15px;
+      box-shadow: 0 0 20px rgba(255, 255, 255, 0.6);
+      transition: transform 0.3s, box-shadow 0.3s;
+    }
+
+    .media-slider img:hover,
+    .media-slider video:hover {
+      transform: scale(1.05);
+      box-shadow: 0 0 35px rgba(255, 255, 255, 1);
+    }
+
+    /* Map */
+    .map-container {
+      margin: 40px auto;
+      max-width: 900px;
+      border: 5px solid #fff;
+      border-radius: 15px;
+      overflow: hidden;
+      box-shadow: 0 0 30px rgba(255,255,255,0.6);
+    }
+
+    iframe {
+      width: 100%;
+      height: 450px;
+      border: none;
+    }
+    </style>
+</head>
+<body>
+    <!-- Backround Video  -->
+    <video autoplay="" muted="" loop="" class="video-background">
+    <source src="bg video1.mp4" type="video/mp4">
+  </video>
+  <div class="video-overlay"></div>
+  <!-- Content  -->
+  <div class="content">
+    <h1>Dwarkadhish Temple</h1>
+
+    <!-- History Content -->
+    <p>
+      The Dwarkadhish Temple, known as the Jagat Mandir, is a significant Hindu pilgrimage site in Gujarat, dedicated to Lord Krishna. It is a part of the sacred Char Dham pilgrimage, built on the site of Krishna's ancient city of Dwarka, which legends say was lost to the sea. The temple is renowned for its intricate architecture, a towering shikhara (spire), and daily rituals, including the dramatic changing of the temple's flag three times a day.
+
+    </p>
+
+    <!-- Temple Images -->
+    <div class="media-slider">
+      <img src="DwarkadhishT1.jpeg" alt="Temple 1">
+      <img src="DwarkadhishT2.jpeg" alt="Temple 2">
+      <img src="DwarakadishT3.jpeg" alt="Temple 3">
+      <img src="DwarakadishT4.jpeg" alt="Temple 4">
+      <img src="DwarakadishT5.jpeg" alt="Temple 5">
+      <img src="DwarkadhishT0.jpeg" alt="Temple 6">
+    </div>
+
+    <br> <!-- Line break between images and videos -->
+
+    <!-- Temple Videos -->
+<h2>Temple Videos</h2>
+<div class="media-slider">
+  <video controls="" autoplay="" muted="" loop="" width="250px">
+    <source src="dwarkadhish video0.mp4" type="video/mp4">
+  </video>
+  <video controls="" autoplay="" muted="" loop="" width="250px">
+    <source src="dwarkadhish video1.mp4" type="video/mp4">
+  </video>
+  <video controls="" autoplay="" muted="" loop="" width="250px">
+    <source src="dwarkadhish video2.mp4" type="video/mp4">
+  </video>
+  <video controls="" autoplay="" muted="" loop="" width="250px">
+    <source src="dwarkadhish video3.mp4" type="video/mp4">
+  </video>
+  <video controls="" autoplay="" muted="" loop="" width="250px">
+    <source src="dwarkadhish video4.mp4" type="video/mp4">
+  </video>
+  <video controls="" autoplay="" muted="" loop="" width="250px">
+    <source src="dwarkadhish video5.mp4" type="video/mp4">
+  </video>
+  <video controls="" autoplay="" muted="" loop="" width="250px">
+    <source src="dwarkadhish video6.mp4" type="video/mp4">
+  </video>
+</div>
+
+
+    <!-- Map -->
+    <div class="map-container">
+      <iframe src="https://www.google.com/maps/embed?pb=!1m16!1m12!1m3!1d23392.430201500727!2d69.07985222479223!3d22.43664261640308!2m3!1f0!2f0!3f0!3m2!1i1024!2i768!4f13.1!2m1!1swest%20india%20dwareaka%20temple%20map!5e0!3m2!1sen!2sin!4v1757766797966!5m2!1sen!2sin" width="600" height="450" style="border:0;" allowfullscreen="" loading="lazy" referrerpolicy="no-referrer-when-downgrade">
+        
+      </iframe>
+    </div>
+
+  </div>
+    
+</body>
+</html>

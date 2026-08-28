@@ -1,0 +1,172 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Kashi Vishwanath Temple</title>
+    <style>
+        
+    /* Reset & Fonts */
+    * { margin: 0; padding: 0; box-sizing: border-box; }
+    body {
+      font-family: Arial, sans-serif;
+      color: #fff;
+      background: #000;
+      overflow-x: hidden;
+    }
+
+    /* Background Video */
+    .video-background {
+      position: fixed;
+      top: 0; left: 0;
+      width: 100%; height: 100%;
+      object-fit: cover;
+      z-index: -2;
+    }
+
+    /* Dark Overlay */
+    .video-overlay {
+      position: fixed;
+      top: 0; left: 0;
+      width: 100%; height: 100%;
+      background: rgba(0, 0, 0, 0.55);
+      z-index: -1;
+    }
+
+    /* Content */
+    .content {
+      position: relative;
+      z-index: 1;
+      padding: 40px;
+      text-align: center;
+    }
+
+    h1 {
+      font-size: 2.5rem;
+      margin-bottom: 20px;
+      text-shadow: 0 0 15px rgba(0,0,0,0.9);
+    }
+
+    p {
+      max-width: 800px;
+      margin: 0 auto 40px auto;
+      line-height: 1.6;
+      font-size: 1.1rem;
+      background: rgba(0, 0, 0, 0.6);
+      padding: 20px;
+      border-radius: 10px;
+    }
+
+    /* Media Slider */
+    .media-slider {
+      display: flex;
+      gap: 20px;
+      overflow-x: auto;
+      scroll-behavior: smooth;
+      padding: 20px;
+      margin-bottom: 30px;
+    }
+
+    .media-slider::-webkit-scrollbar {
+      height: 10px;
+    }
+    .media-slider::-webkit-scrollbar-thumb {
+      background: #888;
+      border-radius: 10px;
+    }
+
+    .media-slider img,
+    .media-slider video {
+      height: 300px;
+      flex-shrink: 0;
+      border-radius: 15px;
+      box-shadow: 0 0 20px rgba(255, 255, 255, 0.6);
+      transition: transform 0.3s, box-shadow 0.3s;
+    }
+
+    .media-slider img:hover,
+    .media-slider video:hover {
+      transform: scale(1.05);
+      box-shadow: 0 0 35px rgba(255, 255, 255, 1);
+    }
+
+    /* Map */
+    .map-container {
+      margin: 40px auto;
+      max-width: 900px;
+      border: 5px solid #fff;
+      border-radius: 15px;
+      overflow: hidden;
+      box-shadow: 0 0 30px rgba(255,255,255,0.6);
+    }
+
+    iframe {
+      width: 100%;
+      height: 450px;
+      border: none;
+    }
+    </style>
+</head>
+<body>
+    <!-- Backround Video  -->
+    <video autoplay="" muted="" loop="" class="video-background">
+    <source src="bg video1.mp4" type="video/mp4">
+  </video>
+  <div class="video-overlay"></div>
+  <!-- Content  -->
+  <div class="content">
+    <h1>Kashi Vishwanath Temple </h1>
+
+    <!-- History Content -->
+    <p>
+       The Kashi Vishwanath Temple is an extremely sacred Hindu site in Varanasi, dedicated to Lord Shiva and housing one of the twelve Jyotirlingas, symbolizing the supreme deity's cosmic power. A pilgrimage to this temple offers a path to spiritual enlightenment and liberation from the cycle of birth and death, known as moksha, and its location on the Ganga River adds to its spiritual significance. The temple is a vibrant center of culture and spirituality, attracting devotees for centuries and contributing to the mystical aura of the ancient city of Kashi. 
+
+    </p>
+
+    <!-- Temple Images -->
+    <div class="media-slider">
+      <img src="Kashi Vishwanath Temple1.jpeg" alt="Temple 1">
+      <img src="Kashi Vishwanath Temple2.jpeg" alt="Temple 2">
+      <img src="Kashi Vishwanath Temple3.jpeg" alt="Temple 3">
+      <img src="Kashi Vishwanath Temple4.jpeg" alt="Temple 4">
+      <img src="Kashi Vishwanath Temple5.jpeg" alt="Temple 5">
+      <img src="Kashi Vishwanath Temple0.jpeg" alt="Temple 6">
+    </div>
+
+    <br> <!-- Line break between images and videos -->
+
+    <!-- Temple Videos -->
+<h2>Temple Videos</h2>
+<div class="media-slider">
+  <video controls="" autoplay="" muted="" loop="" width="250px">
+    <source src="vishwanath video0.mp4" type="video/mp4">
+  </video>
+  <video controls="" autoplay="" muted="" loop="" width="250px">
+    <source src="vishwanath video1.mp4" type="video/mp4">
+  </video>
+  <video controls="" autoplay="" muted="" loop="" width="250px">
+    <source src="vishwanath video2.mp4" type="video/mp4">
+  </video>
+  <video controls="" autoplay="" muted="" loop="" width="250px">
+    <source src="vishwanath video3.mp4" type="video/mp4">
+  </video>
+  <video controls="" autoplay="" muted="" loop="" width="250px">
+    <source src="visheanath video4.mp4" type="video/mp4">
+  </video>
+  <video controls="" autoplay="" muted="" loop="" width="250px">
+    <source src="vishwanath video5.mp4" type="video/mp4">
+  </video>
+</div>
+
+
+    <!-- Map -->
+    <div class="map-container">
+     <iframe src="https://www.google.com/maps/embed?pb=!1m16!1m12!1m3!1d3606.814507793075!2d83.00917477438092!3d25.310435477106623!2m3!1f0!2f0!3f0!3m2!1i1024!2i768!4f13.1!2m1!1skashi%20viswanath%20temple!5e0!3m2!1sen!2sin!4v1757756642338!5m2!1sen!2sin" width="600" height="450" style="border:0;" allowfullscreen="" loading="lazy" referrerpolicy="no-referrer-when-downgrade">
+
+     </iframe>
+    </div>
+
+  </div>
+    
+</body>
+</html>

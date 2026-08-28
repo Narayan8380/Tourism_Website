@@ -1,0 +1,171 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Dakshineswar Kali Temple</title>
+    <style>
+        
+    /* Reset & Fonts */
+    * { margin: 0; padding: 0; box-sizing: border-box; }
+    body {
+      font-family: Arial, sans-serif;
+      color: #fff;
+      background: #000;
+      overflow-x: hidden;
+    }
+
+    /* Background Video */
+    .video-background {
+      position: fixed;
+      top: 0; left: 0;
+      width: 100%; height: 100%;
+      object-fit: cover;
+      z-index: -2;
+    }
+
+    /* Dark Overlay */
+    .video-overlay {
+      position: fixed;
+      top: 0; left: 0;
+      width: 100%; height: 100%;
+      background: rgba(0, 0, 0, 0.55);
+      z-index: -1;
+    }
+
+    /* Content */
+    .content {
+      position: relative;
+      z-index: 1;
+      padding: 40px;
+      text-align: center;
+    }
+
+    h1 {
+      font-size: 2.5rem;
+      margin-bottom: 20px;
+      text-shadow: 0 0 15px rgba(0,0,0,0.9);
+    }
+
+    p {
+      max-width: 800px;
+      margin: 0 auto 40px auto;
+      line-height: 1.6;
+      font-size: 1.1rem;
+      background: rgba(0, 0, 0, 0.6);
+      padding: 20px;
+      border-radius: 10px;
+    }
+
+    /* Media Slider */
+    .media-slider {
+      display: flex;
+      gap: 20px;
+      overflow-x: auto;
+      scroll-behavior: smooth;
+      padding: 20px;
+      margin-bottom: 30px;
+    }
+
+    .media-slider::-webkit-scrollbar {
+      height: 10px;
+    }
+    .media-slider::-webkit-scrollbar-thumb {
+      background: #888;
+      border-radius: 10px;
+    }
+
+    .media-slider img,
+    .media-slider video {
+      height: 300px;
+      flex-shrink: 0;
+      border-radius: 15px;
+      box-shadow: 0 0 20px rgba(255, 255, 255, 0.6);
+      transition: transform 0.3s, box-shadow 0.3s;
+    }
+
+    .media-slider img:hover,
+    .media-slider video:hover {
+      transform: scale(1.05);
+      box-shadow: 0 0 35px rgba(255, 255, 255, 1);
+    }
+
+    /* Map */
+    .map-container {
+      margin: 40px auto;
+      max-width: 900px;
+      border: 5px solid #fff;
+      border-radius: 15px;
+      overflow: hidden;
+      box-shadow: 0 0 30px rgba(255,255,255,0.6);
+    }
+
+    iframe {
+      width: 100%;
+      height: 450px;
+      border: none;
+    }
+    </style>
+</head>
+<body>
+    <!-- Backround Video  -->
+    <video autoplay="" muted="" loop="" class="video-background">
+    <source src="bg video1.mp4" type="video/mp4">
+  </video>
+  <div class="video-overlay"></div>
+  <!-- Content  -->
+  <div class="content">
+    <h1>Dakshineswar Kali Temple</h1>
+
+    <!-- History Content -->
+    <p>
+    The Dakshineswar Kali Temple is a deeply revered and architecturally significant Hindu temple on the banks of the Hooghly River, dedicated to Goddess Kali. Founded by Rani Rashmoni in 1855, it features traditional Nava-ratna (nine-spired) architecture and is famously associated with the mystical insights and spiritual teachings of Ramakrishna Paramhansa. The complex also includes shrines for Lord Shiva and other deities, making it a major pilgrimage site and an important cultural landmark in Kolkata.
+
+    </p>
+
+    <!-- Temple Images -->
+    <div class="media-slider">
+      <img src="Dk temple0.jpeg" alt="Temple 1">
+      <img src="dk temple1.jpeg" alt="Temple 2">
+      <img src="dk temple2.jpeg" alt="Temple 3">
+      <img src="dk temple3.jpeg" alt="Temple 4">
+      <img src="dk temple4.jpeg" alt="Temple 5">
+      <img src="dk temple5.jpeg" alt="Temple 6">
+    </div>
+
+    <br> <!-- Line break between images and videos -->
+
+    <!-- Temple Videos -->
+<h2>Temple Videos</h2>
+<div class="media-slider">
+  <video controls="" autoplay="" muted="" loop="" width="250px">
+    <source src="de video0 - Copy.mp4" type="video/mp4">
+  </video>
+  <video controls="" autoplay="" muted="" loop="" width="250px">
+    <source src="de video1 - Copy.mp4" type="video/mp4">
+  </video>
+  <video controls="" autoplay="" muted="" loop="" width="250px">
+    <source src="de video2 - Copy.mp4" type="video/mp4">
+  </video>
+  <video controls="" autoplay="" muted="" loop="" width="250px">
+    <source src="de video3 - Copy.mp4" type="video/mp4">
+  </video>
+  <video controls="" autoplay="" muted="" loop="" width="250px">
+    <source src="de video4 - Copy.mp4" type="video/mp4">
+  </video>
+  <video controls="" autoplay="" muted="" loop="" width="250px">
+    <source src="de video5 - Copy.mp4" type="video/mp4">
+  </video>
+</div>
+
+
+    <!-- Map -->
+    <div class="map-container">
+      <iframe src="https://www.google.com/maps/embed?pb=!1m18!1m12!1m3!1d29456.12931242425!2d88.35113577712481!3d22.65318594450949!2m3!1f0!2f0!3f0!3m2!1i1024!2i768!4f13.1!3m3!1m2!1s0x39f89d03ddd97829%3A0xffa380efed305d4c!2sDakshineswar%20Kali%20Temple!5e0!3m2!1sen!2sin!4v1757770737947!5m2!1sen!2sin" width="600" height="450" style="border:0;" allowfullscreen="" loading="lazy" referrerpolicy="no-referrer-when-downgrade">
+      </iframe>
+    </div>
+
+  </div>
+    
+</body>
+</html>

@@ -1,0 +1,175 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Somanath Temple</title>
+    <style>
+        
+    /* Reset & Fonts */
+    * { margin: 0; padding: 0; box-sizing: border-box; }
+    body {
+      font-family: Arial, sans-serif;
+      color: #fff;
+      background: #000;
+      overflow-x: hidden;
+    }
+
+    /* Background Video */
+    .video-background {
+      position: fixed;
+      top: 0; left: 0;
+      width: 100%; height: 100%;
+      object-fit: cover;
+      z-index: -2;
+    }
+
+    /* Dark Overlay */
+    .video-overlay {
+      position: fixed;
+      top: 0; left: 0;
+      width: 100%; height: 100%;
+      background: rgba(0, 0, 0, 0.55);
+      z-index: -1;
+    }
+
+    /* Content */
+    .content {
+      position: relative;
+      z-index: 1;
+      padding: 40px;
+      text-align: center;
+    }
+
+    h1 {
+      font-size: 2.5rem;
+      margin-bottom: 20px;
+      text-shadow: 0 0 15px rgba(0,0,0,0.9);
+    }
+
+    p {
+      max-width: 800px;
+      margin: 0 auto 40px auto;
+      line-height: 1.6;
+      font-size: 1.1rem;
+      background: rgba(0, 0, 0, 0.6);
+      padding: 20px;
+      border-radius: 10px;
+    }
+
+    /* Media Slider */
+    .media-slider {
+      display: flex;
+      gap: 20px;
+      overflow-x: auto;
+      scroll-behavior: smooth;
+      padding: 20px;
+      margin-bottom: 30px;
+    }
+
+    .media-slider::-webkit-scrollbar {
+      height: 10px;
+    }
+    .media-slider::-webkit-scrollbar-thumb {
+      background: #888;
+      border-radius: 10px;
+    }
+
+    .media-slider img,
+    .media-slider video {
+      height: 300px;
+      flex-shrink: 0;
+      border-radius: 15px;
+      box-shadow: 0 0 20px rgba(255, 255, 255, 0.6);
+      transition: transform 0.3s, box-shadow 0.3s;
+    }
+
+    .media-slider img:hover,
+    .media-slider video:hover {
+      transform: scale(1.05);
+      box-shadow: 0 0 35px rgba(255, 255, 255, 1);
+    }
+
+    /* Map */
+    .map-container {
+      margin: 40px auto;
+      max-width: 900px;
+      border: 5px solid #fff;
+      border-radius: 15px;
+      overflow: hidden;
+      box-shadow: 0 0 30px rgba(255,255,255,0.6);
+    }
+
+    iframe {
+      width: 100%;
+      height: 450px;
+      border: none;
+    }
+    </style>
+</head>
+<body>
+    <!-- Backround Video  -->
+    <video autoplay="" muted="" loop="" class="video-background">
+    <source src="bg video1.mp4" type="video/mp4">
+  </video>
+  <div class="video-overlay"></div>
+  <!-- Content  -->
+  <div class="content">
+    <h1>Somanath Temple</h1>
+
+    <!-- History Content -->
+    <p>
+      The Somnath Temple is a revered symbol of faith, architecture, and resilience, representing the first of the holy Jyotirlingas, where Lord Shiva's divine light manifested. Located on the coast of the Arabian Sea, its history is marked by repeated destruction and reconstruction, with each iteration highlighting the enduring spirit of devotion. It's a significant pilgrimage site, a testament to India's spiritual heritage, and a blend of intricate architecture with deep historical and mythical significance.
+
+    </p>
+
+    <!-- Temple Images -->
+    <div class="media-slider">
+      <img src="somnath temple1.jpeg" alt="Temple 1">
+      <img src="Trimbakeshwar 2.jpeg" alt="Temple 2">
+      <img src="somnath temple3.jpeg" alt="Temple 3">
+      <img src="somnath temple4.jpeg" alt="Temple 4">
+      <img src="somnath temple5.jpeg" alt="Temple 5">
+      <img src="somnath temple0.jpeg" alt="Temple 6">
+    </div>
+
+    <br> <!-- Line break between images and videos -->
+
+    <!-- Temple Videos -->
+<h2>Temple Videos</h2>
+<div class="media-slider">
+  <video controls="" autoplay="" muted="" loop="" width="250px">
+    <source src="somnath video0.mp4" type="video/mp4">
+  </video>
+  <video controls="" autoplay="" muted="" loop="" width="250px">
+    <source src="somnath video1.mp4" type="video/mp4">
+  </video>
+  <video controls="" autoplay="" muted="" loop="" width="250px">
+    <source src="somnath video2.mp4" type="video/mp4">
+  </video>
+  <video controls="" autoplay="" muted="" loop="" width="250px">
+    <source src="somnath video3.mp4" type="video/mp4">
+  </video>
+  <video controls="" autoplay="" muted="" loop="" width="250px">
+    <source src="somnath video4.mp4" type="video/mp4">
+  </video>
+  <video controls="" autoplay="" muted="" loop="" width="250px">
+    <source src="somnath video5.mp4" type="video/mp4">
+  </video>
+  <video controls="" autoplay="" muted="" loop="" width="250px">
+    <source src="somnath video6.mp4" type="video/mp4">
+  </video>
+</div>
+
+
+    <!-- Map -->
+    <div class="map-container">
+      <iframe src="https://www.google.com/maps/embed?pb=!1m18!1m12!1m3!1d3727.604271050819!2d70.39868197423517!3d20.8879948926004!2m3!1f0!2f0!3f0!3m2!1i1024!2i768!4f13.1!3m3!1m2!1s0x3bfd329f0417cb75%3A0x2f5a510de9857963!2sShree%20Somnath%20Temple!5e0!3m2!1sen!2sin!4v1757767004762!5m2!1sen!2sin" width="600" height="450" style="border:0;" allowfullscreen="" loading="lazy" referrerpolicy="no-referrer-when-downgrade">
+        
+      </iframe>
+    </div>
+
+  </div>
+    
+</body>
+</html>

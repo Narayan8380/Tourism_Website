@@ -1,0 +1,166 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Digha Beach</title>
+    <style>
+        
+    /* Reset & Fonts */
+    * { margin: 0; padding: 0; box-sizing: border-box; }
+    body {
+      font-family: Arial, sans-serif;
+      color: #fff;
+      background: #000;
+      overflow-x: hidden;
+    }
+
+    /* Background Video */
+    .video-background {
+      position: fixed;
+      top: 0; left: 0;
+      width: 100%; height: 100%;
+      object-fit: cover;
+      z-index: -2;
+    }
+
+    /* Dark Overlay */
+    .video-overlay {
+      position: fixed;
+      top: 0; left: 0;
+      width: 100%; height: 100%;
+      background: rgba(0, 0, 0, 0.55);
+      z-index: -1;
+    }
+
+    /* Content */
+    .content {
+      position: relative;
+      z-index: 1;
+      padding: 40px;
+      text-align: center;
+    }
+
+    h1 {
+      font-size: 2.5rem;
+      margin-bottom: 20px;
+      text-shadow: 0 0 15px rgba(0,0,0,0.9);
+    }
+
+    p {
+      max-width: 800px;
+      margin: 0 auto 40px auto;
+      line-height: 1.6;
+      font-size: 1.1rem;
+      background: rgba(0, 0, 0, 0.6);
+      padding: 20px;
+      border-radius: 10px;
+    }
+
+    /* Media Slider */
+    .media-slider {
+      display: flex;
+      gap: 20px;
+      overflow-x: auto;
+      scroll-behavior: smooth;
+      padding: 20px;
+      margin-bottom: 30px;
+    }
+
+    .media-slider::-webkit-scrollbar {
+      height: 10px;
+    }
+    .media-slider::-webkit-scrollbar-thumb {
+      background: #888;
+      border-radius: 10px;
+    }
+
+    .media-slider img,
+    .media-slider video {
+      height: 300px;
+      flex-shrink: 0;
+      border-radius: 15px;
+      box-shadow: 0 0 20px rgba(255, 255, 255, 0.6);
+      transition: transform 0.3s, box-shadow 0.3s;
+    }
+
+    .media-slider img:hover,
+    .media-slider video:hover {
+      transform: scale(1.05);
+      box-shadow: 0 0 35px rgba(255, 255, 255, 1);
+    }
+
+    /* Map */
+    .map-container {
+      margin: 40px auto;
+      max-width: 900px;
+      border: 5px solid #fff;
+      border-radius: 15px;
+      overflow: hidden;
+      box-shadow: 0 0 30px rgba(255,255,255,0.6);
+    }
+
+    iframe {
+      width: 100%;
+      height: 450px;
+      border: none;
+    }
+    </style>
+</head>
+<body>
+    <!-- Backround Video  -->
+    <video autoplay="" muted="" loop="" class="video-background">
+    <source src="bg-8.mp4" type="video/mp4">
+  </video>
+  <div class="video-overlay"></div>
+  <!-- Content  -->
+  <div class="content">
+    <h1>Digha Beach</h1>
+
+    <!-- History Content -->
+    <p>Digha Beach is a popular seaside resort town in West Bengal, India, known for its shallow, sandy beaches and picturesque casuarina-lined shores. Located at the northern end of the Bay of Bengal, it offers attractions like Old Digha and New Digha beaches, a local aquarium, and nearby areas such as the Bichitrapur mangrove forest. It is a favorite weekend getaway from Kolkata, famous for its views of sunrise and sunset.</p>
+
+    <!-- beaches Images -->
+    <div class="media-slider">
+      <img src="Digha Beach1.jpeg" alt="image">
+      <img src="Digha Beach2.jpeg" alt="image">
+      <img src="Digha Beach3.jpeg" alt="image">
+      <img src="Digha Beach4.jpeg" alt="image">
+      <img src="Digha Beach5.jpeg" alt="image">
+      <img src="Digha Beach0.jpeg" alt="image">
+    </div>
+
+    <br> <!-- Line break between images and videos -->
+
+    <!-- Temple Videos -->
+<h2>Beaches Videos</h2>
+<div class="media-slider">
+  <video controls="" autoplay="" muted="" loop="" width="250px">
+    <source src="db video0.mp4" type="video/mp4">
+  </video>
+  <video controls="" autoplay="" muted="" loop="" width="250px">
+    <source src="db video1.mp4" type="video/mp4">
+  </video>
+  <video controls="" autoplay="" muted="" loop="" width="250px">
+    <source src="db video2.mp4" type="video/mp4">
+  </video>
+  <video controls="" autoplay="" muted="" loop="" width="250px">
+    <source src="db video3.mp4" type="video/mp4">
+  </video>
+  <video controls="" autoplay="" muted="" loop="" width="250px">
+    <source src="db video4.mp4" type="video/mp4">
+  </video>
+</div>
+
+
+    <!-- Map -->
+    <div class="map-container">
+     <iframe src="https://www.google.com/maps/embed?pb=!1m18!1m12!1m3!1d14836.65306821485!2d87.4972511359399!3d21.618560731352684!2m3!1f0!2f0!3f0!3m2!1i1024!2i768!4f13.1!3m3!1m2!1s0x3a1ccd0dcd0de409%3A0xc4d2d6556ab971f5!2sNew%20Digha%20Beach!5e0!3m2!1sen!2sin!4v1757884694167!5m2!1sen!2sin" width="600" height="450" style="border:0;" allowfullscreen="" loading="lazy" referrerpolicy="no-referrer-when-downgrade">
+
+     </iframe>
+    </div>
+
+  </div>
+    
+</body>
+</html>
